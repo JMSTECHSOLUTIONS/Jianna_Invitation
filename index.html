@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e9c6d8">
+<title>Jianna Brielle Canciller | A Royal Invitation</title>
+<style>
+:root{--wine:#e8bfd2;--wine2:#d9b4d5;--rose:#e8bfd2;--smoke:#f2dce8;--lav:#d9c9eb;--purple:#cbb9e2;--gold:#d9b4d5;--cream:#fffafd;--ink:#57445f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:linear-gradient(180deg,#f8e8ef 0%,#efd5e4 42%,#e3d8f1 100%);overflow-x:hidden}
+a{color:inherit}.script{font-family:'Edwardian Script ITC','Bickham Script Pro 3','Brush Script MT','Segoe Script',cursive;font-style:italic}
+section{padding:64px 18px;position:relative}.wrap{width:min(780px,100%);margin:auto;text-align:center}
+h1,h2,h3,p{margin-top:0}h1{font-size:clamp(54px,13vw,92px);font-weight:400;line-height:.95;color:#725b79;margin:8px 0;text-shadow:0 2px 12px #ffffff88}
+h2{font-size:clamp(29px,7vw,43px);font-weight:400;color:#765d82;margin:8px 0 18px}h3{font-size:24px;font-weight:400;color:#8b5b76;margin:8px 0}
+p{line-height:1.75}.eyebrow{text-transform:uppercase;letter-spacing:.2em;font:10px Arial,sans-serif;color:var(--gold)}
+.goldline{color:#b58bb7;letter-spacing:.4em;margin:16px}
+.btn{display:inline-block;text-decoration:none;border:1px solid var(--gold);background:linear-gradient(135deg,#fff8ed,#e6ccda);border-radius:30px;padding:12px 22px;margin:7px 4px;font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#51233f;cursor:pointer}
+.hero{min-height:100svh;display:grid;place-items:center;padding:38px 16px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 78%,#ffffffaa 0,transparent 42%),linear-gradient(145deg,#f7e4ed,#e8c9dc 52%,#d9cbed)}
+.hero:before,.hero:after{content:"✦  ✧  ❀  ✧  ✦";position:absolute;color:#b58bb7;letter-spacing:.6em;font-size:16px;opacity:.85}.hero:before{top:5%}.hero:after{bottom:4%}
+.spark{position:absolute;color:#b58bb7;font-size:23px;animation:twinkle 2s infinite alternate}.s1{left:8%;top:18%}.s2{right:8%;top:23%;animation-delay:.7s}.s3{left:13%;bottom:20%;animation-delay:1s}.s4{right:13%;bottom:19%;animation-delay:.4s}
+@keyframes twinkle{to{opacity:.3;transform:scale(.7)}}
+.frame{position:relative;z-index:2;width:min(620px,100%);padding:34px 20px;border:1px solid var(--gold);outline:5px solid #fff5e51a;border-radius:270px 270px 26px 26px;background:linear-gradient(160deg,#fff9f0ed,#ead6e6ed);box-shadow:0 24px 65px #1b061c80;text-align:center;color:var(--ink)}
+.castle{width:min(96%,550px);height:auto;display:block;margin:4px auto 10px;filter:drop-shadow(0 8px 9px #32142e55)}
+.portrait{display:block;width:min(76%,340px);height:auto;max-height:440px;object-fit:cover;object-position:center top;margin:18px auto;border:5px solid var(--gold);outline:5px solid #fff8ef;border-radius:180px 180px 20px 20px;box-shadow:0 14px 34px #32142e55}
+.subtitle{font-size:21px;color:#80516f}.date{font-size:16px;letter-spacing:.18em;color:#8b6536;margin:18px 0}
+.envelope-area{padding:65px 18px 72px;text-align:center;background:linear-gradient(180deg,#f1dce8,#e5d8f0)}
+.envelope-wrap{width:min(420px,92vw);margin:28px auto 15px;perspective:1100px;cursor:pointer;outline:none}
+.envelope{position:relative;height:260px;background:linear-gradient(145deg,#f2e3c7,#d9c19c);border:1px solid #d6bd8c;box-shadow:0 20px 45px #17071399;border-radius:5px;transform-style:preserve-3d;transition:transform 1s}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#c9ad86 50%,#ead9b8 100%);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);z-index:2}
+.envelope:after{content:"";position:absolute;left:0;right:0;top:0;height:58%;background:linear-gradient(160deg,#fff1d7,#d8c09b);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s;z-index:4;border:1px solid #c5a77a}
+.letter{position:absolute;left:7%;right:7%;bottom:12px;height:78%;padding:22px 14px;background:#fff8e9;color:#4d2b3e;box-shadow:0 2px 15px #6b4b2c55;transition:transform 1s;z-index:1;display:flex;flex-direction:column;justify-content:center}
+.seal{position:absolute;z-index:5;left:50%;top:58%;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f7dce8,#cdbce8 75%);border:3px solid #ead7ef;color:#806b91;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #3d142a66;transition:opacity .4s}
+.envelope-wrap.open .envelope:after{transform:rotateX(180deg);z-index:0}.envelope-wrap.open .letter{transform:translateY(-125px);z-index:5}.envelope-wrap.open .seal{opacity:0;pointer-events:none}
+.envelope-hint{font-size:14px;color:#765d82;letter-spacing:.03em}
+.panel{background:#fff8ef;border:1px solid #d8bd7b;border-radius:20px;padding:23px 18px;box-shadow:0 12px 30px #1c071b55;color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:25px}.rose{background:linear-gradient(145deg,#efd5e4,#d9c9eb)}.purple{background:linear-gradient(145deg,#e8d8f1,#d5c5e8)}
+.countdown{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:22px 0}.count{min-width:68px;padding:12px 8px;border:1px solid var(--gold);border-radius:13px;background:#fff8ef;color:var(--ink)}.count b{display:block;font-size:25px;color:#956b91}.count small{font:9px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.dress-img{width:100%;height:auto;border:1px solid var(--gold);border-radius:16px;box-shadow:0 12px 30px #1b071b55}
+.faq{text-align:left;margin:12px auto;max-width:650px;background:#fff8ef;border:1px solid #d8bd7b;border-radius:15px;padding:16px 18px;color:var(--ink)}.faq b{color:#855d82;font-weight:400}
+.sponsor-paper{background:linear-gradient(145deg,#fff9ed,#eadbc8);color:#4c2a3e;border:1px solid #d5bb83;border-radius:4px;padding:25px 18px;box-shadow:0 15px 30px #1b071b55;max-width:690px;margin:24px auto;position:relative}
+.sponsor-paper:before{content:"✿  ❀  ✿";display:block;color:#b58bb7;letter-spacing:.8em;margin-bottom:15px}
+.name-list{list-style:none;padding:0;margin:0;columns:2;column-gap:20px;text-align:center}.name-list li{break-inside:avoid;padding:5px 2px;border-bottom:1px solid #ddcdb5;font-size:15px}
+input,textarea,select{width:100%;padding:13px;border:1px solid #d4b67b;border-radius:12px;background:#fffdf9;font:15px Georgia,serif;color:#57374f;margin:7px 0 13px}
+label{display:block;text-align:left;font-size:13px;color:#704866;margin-top:8px}
+footer{text-align:center;padding:38px 15px;background:linear-gradient(135deg,#efd5e4,#d9c9eb);border-top:1px solid var(--gold);color:#725b79}footer h2{color:#765d82}
+@media(min-width:620px){.grid{grid-template-columns:1fr 1fr}.frame{padding:45px 38px}.envelope{height:290px}.name-list{column-gap:35px}}
+
+/* ===== Background scene, fireworks, music ===== */
+body{color:var(--ink);background:linear-gradient(180deg,#f3d9e8,#e3d4f0)}
+.eyebrow{color:#8e6a9c}
+.scene{position:fixed;top:0;left:50%;transform:translateX(-50%);width:min(100%,780px);height:100vh;height:100lvh;z-index:0;display:flex;pointer-events:none;overflow:hidden}
+.scene img{width:50%;height:100%;object-fit:cover;object-position:center top;display:block}
+#fireworks{position:fixed;top:0;left:50%;transform:translateX(-50%);width:min(100%,780px);height:100vh;height:100lvh;z-index:1;pointer-events:none}
+header.hero,section,footer{position:relative;z-index:2}
+.hero{background:transparent}
+.rose,.purple,.envelope-area{background:transparent}
+section .wrap{background:rgba(255,247,251,.74);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);border:1px solid #ffffffb0;border-radius:26px;padding:30px 18px;box-shadow:0 12px 34px #5a2f6a24}
+.name-list li{overflow-wrap:anywhere}
+.music-btn{position:fixed;right:14px;bottom:14px;z-index:50;width:48px;height:48px;border-radius:50%;border:1px solid #cdaee0;background:#fff8ef;color:#765d82;font-size:22px;cursor:pointer;box-shadow:0 6px 18px #4a246044;display:grid;place-items:center;padding:0}
+.music-btn.off:after{content:"";position:absolute;width:30px;height:2px;background:#9e5277;transform:rotate(-45deg)}
+@media(prefers-reduced-motion:reduce){.spark{animation:none}}
+
+/* ===== v2: full-width scene + cinematic fireworks ===== */
+.scene-bg{position:fixed;inset:0;z-index:0;display:flex;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,#5b2f86,#b3569f 55%,#e9a6c9)}
+.scene-bg div{width:50%;height:100%;background-size:cover;background-position:center top;filter:blur(14px) saturate(1.15);transform:scale(1.18)}
+@media(min-width:800px){.scene{-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}}
+#fireworks{left:0;transform:none;width:100%;z-index:4}
+
+/* ===== Tap-to-open gate (guarantees music starts) ===== */
+.gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(70,30,100,.38);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);transition:opacity .8s,visibility .8s;cursor:pointer}
+.gate.hide{opacity:0;visibility:hidden;pointer-events:none}
+.gate-card{width:min(420px,100%);text-align:center;padding:36px 22px 30px;border:2px solid #d9b4d5;outline:6px solid #fff8f19c;border-radius:200px 200px 26px 26px;background:linear-gradient(160deg,#fffaf5f2,#f1dce9ee);box-shadow:0 20px 60px #3f1c3866;color:#57445f}
+.gate-card h1{font-size:clamp(40px,11vw,60px);margin:6px 0 0;color:#725b79}
+.gate-card .btn{margin-top:16px;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+body.locked{overflow:hidden}
+</style>
+</head>
+<body class="locked">
+<div class="scene-bg" aria-hidden="true"><div style="background-image:url(assets/jianna-side-left.jpg)"></div><div style="background-image:url(assets/jianna-side-right.jpg)"></div></div>
+<div class="scene" aria-hidden="true"><img src="assets/jianna-side-left.jpg" alt=""><img src="assets/jianna-side-right.jpg" alt=""></div>
+<canvas id="fireworks" aria-hidden="true"></canvas>
+<audio id="bgMusic" src="assets/i-see-the-light.mp3" autoplay loop preload="auto" playsinline></audio>
+<div class="gate" id="gate" role="button" tabindex="0" aria-label="Tap to open the invitation">
+<div class="gate-card"><div class="eyebrow">You are invited</div><div class="script subtitle" style="font-size:22px;color:#80516f">Once upon a time...</div><h1>Jianna Brielle</h1><div style="font-size:22px;color:#704766">turns ONE</div><div class="goldline">✧ ♕ ✧</div><span class="btn">Tap to open ♪</span></div></div>
+<button class="music-btn" id="musicBtn" type="button" aria-label="Play or pause music">♪</button>
+<header class="hero" id="top">
+<span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">✧</span><span class="spark s4">✦</span>
+<div class="frame">
+<div class="eyebrow">A little princess is turning one</div>
+<div class="script subtitle">Once upon a time...</div>
+<h1>Jianna Brielle</h1><h2 style="color:#704766">turns ONE</h2>
+<img class="castle" src="assets/jianna-realistic-castle.webp" alt="Royal fairytale castle for Jianna">
+<img class="portrait" src="assets/jianna-portrait.jpg" alt="Jianna in her royal princess gown">
+<div class="script subtitle">You are cordially invited to</div>
+<h2 style="color:#704766">Jianna Brielle Canciller’s<br>1st Birthday & Baptism</h2>
+<div class="date">DECEMBER 29, 2026</div><div class="goldline">✧ ❀ ♕ ❀ ✧</div>
+<a class="btn" href="#envelope">Open the royal invitation</a>
+</div></header>
+
+<section class="envelope-area" id="envelope">
+<div class="wrap"><div class="eyebrow">A special letter for you</div><h2>A Royal Invitation</h2>
+<p class="script" style="font-size:25px">A little note from our family</p>
+<div class="envelope-wrap" id="envelopeButton" role="button" tabindex="0" aria-label="Open the invitation envelope">
+<div class="envelope"><div class="letter"><div class="eyebrow" style="color:#987443">Dear Family and Friends</div><div class="script" style="font-size:28px;margin:10px 0">You are invited!</div><div style="font-size:13px;line-height:1.5">Celebrate the first birthday and baptism of<br><b>Jianna Brielle Canciller</b></div></div><div class="seal">♡</div></div>
+</div>
+<div class="envelope-hint" id="envelopeHint">Tap the wax seal to open the envelope</div>
+<p style="font-size:13px;color:#765d82">A little moment, a lifetime of memories.</p>
+</div></section>
+
+<section id="invitation"><div class="wrap">
+<div class="eyebrow">To our beloved family and friends</div><h2>Dear Family and Friends</h2>
+<p class="script" style="font-size:25px">With hearts full of love and gratitude,</p>
+<p>We joyfully invite you to celebrate a beautiful milestone as our little princess, <b>Jianna Brielle Canciller</b>, receives the Sacrament of Baptism and celebrates her 1st Birthday. Your presence will make her special day even more meaningful.</p>
+<div class="goldline">✧ ❀ ✧</div>
+<div class="countdown"><div class="count"><b id="days">--</b><small>Days</small></div><div class="count"><b id="hours">--</b><small>Hours</small></div><div class="count"><b id="mins">--</b><small>Minutes</small></div><div class="count"><b id="secs">--</b><small>Seconds</small></div></div>
+</div></section>
+
+<section class="rose" id="details"><div class="wrap"><div class="eyebrow">The celebration</div><h2>When & Where</h2>
+<div class="grid">
+<article class="panel"><div class="goldline">♕ CHURCH CEREMONY ♕</div><h3>Baptism</h3><p><b>11:00 AM</b><br>Church in the Sky<br>Muzon, Taytay, Rizal</p><a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Church+in+the+Sky+Muzon+Taytay+Rizal">View Church Map</a></article>
+<article class="panel"><div class="goldline">✧ ROYAL RECEPTION ✧</div><h3>Birthday Celebration</h3><p><b>4:00 PM Registration</b><br>Hardin Private Resort<br>Mambog, Binangonan, Rizal</p><a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Hardin+Private+Resort+Mambog+Binangonan+Rizal">View Venue Map</a></article>
+</div></div></section>
+
+<section class="purple" id="dress-code"><div class="wrap"><div class="eyebrow">A touch of royal elegance</div><h2>Dress Code & Sample Outfits</h2>
+<p>Simple semi-formal looks are perfectly welcome. Here are the attire guides for adults and children.</p>
+<img class="dress-img" src="assets/dress-code-guide.jpg" loading="lazy" alt="Sample outfit guide">
+<p style="margin-top:18px"><b>For the Baptism – Adults:</b> Semi-formal white attire.</p>
+<p><b>For the Venue – Adults:</b> Semi-formal pastel purple attire.</p>
+<p><b>For the Kids:</b> Any Prince or Princess character outfit, in any color except pink.</p>
+<p style="font-size:17px;color:#765d82"><b>Please refrain from wearing pink.</b></p>
+</div></section>
+
+<section class="rose" id="special-tributes"><div class="wrap"><div class="eyebrow">A special part of Jianna’s celebration</div><h2>12 Wishes & 12 Gifts</h2>
+<p>With love and gratitude, we are honored to have these wonderful people share in Jianna’s special day.</p>
+<div class="grid">
+<article class="sponsor-paper"><h3>12 Wishes</h3><ul class="name-list">
+<li>Joel Canciller</li>
+<li>Maria Victoria Canciller</li>
+<li>Marilou Encinares</li>
+<li>Joella Mae Canciller</li>
+<li>Ma.Luisa Encinares</li>
+<li>Joana Felonia</li>
+<li>Janina Patola</li>
+<li>Rosario Patola</li>
+<li>Marjo Cobrador</li>
+<li>Annrowejane Cruz</li>
+<li>Angel Mercado</li>
+<li>Edward Tuvera AKA KUYA MO BOSS</li>
+</ul></article>
+<article class="sponsor-paper"><h3>12 Gifts</h3><ul class="name-list">
+<li>Ate Royalty</li>
+<li>Ate Margaux Mejia</li>
+<li>Tito Wayne Coruno</li>
+<li>Ninang Sheng Villafania</li>
+<li>Ninong Ehdrian</li>
+<li>Ninang Jenalyn Cantoria</li>
+<li>Ninang Glaiza Calooy</li>
+<li>Ninang Ayra Sicat</li>
+<li>Ninang Jazelle Magallanes</li>
+<li>Ninong Dieno Boticario</li>
+<li>Ninang Jazelle Joy</li>
+<li>Ninong Chuck Rona</li>
+</ul></article>
+</div></div></section>
+
+<section id="rsvp"><div class="wrap"><div class="eyebrow">Kindly let us know</div><h2>Royal RSVP</h2>
+<p>Your presence is the greatest gift. Kindly confirm your attendance below.</p>
+<form name="royal-rsvp" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="royal-rsvp"><p hidden><label>Do not fill this out: <input name="bot-field"></label></p>
+<div class="panel"><label for="guest">Guest / Parent Name</label><input id="guest" name="Guest or Parent Name" required placeholder="Enter your full name">
+<label for="children">Children’s Names (if any)</label><textarea id="children" name="Children Names" rows="3" placeholder="Enter each child's name"></textarea>
+<label for="status">Attendance</label><select id="status" name="Attendance" required><option value="">Please select</option><option>Coming</option><option>Undecided</option></select>
+<button class="btn" type="submit">Submit RSVP</button></div></form>
+<p style="font-size:13px">Thank you for responding. We look forward to celebrating with you!</p>
+</div></section>
+
+<section id="reminders"><div class="wrap"><div class="eyebrow">A little help for our guests</div><h2>Guest Reminders</h2>
+<div class="faq"><b>What is the event date?</b><p>December 29, 2026.</p></div>
+<div class="faq"><b>What should adults wear?</b><p>Semi-formal white attire for the Baptism and semi-formal pastel purple attire for the venue.</p></div>
+<div class="faq"><b>What should children wear?</b><p>Prince or Princess character outfits in any color except pink.</p></div>
+<div class="faq"><b>May I bring my children?</b><p>Please include their names in the RSVP form so we can prepare the guest list.</p></div>
+</div></section>
+<footer><div class="goldline">✧ ♕ ✧</div><h2 class="script">With love,</h2><p>Mommy, Daddy & Princess Jianna</p><p style="font-size:13px;opacity:.8">Thank you for being part of her happily ever after.</p></footer>
+<script>
+const envelope=document.getElementById('envelopeButton');
+function toggleEnvelope(){envelope.classList.toggle('open');document.getElementById('envelopeHint').textContent=envelope.classList.contains('open')?'Your invitation is open — scroll down to read the details':'Tap the wax seal to open the envelope';}
+envelope.addEventListener('click',toggleEnvelope);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleEnvelope();}});
+const target=new Date('2026-12-29T11:00:00+08:00').getTime();
+function tick(){let d=Math.max(0,target-Date.now());for(const [id,n] of [['days',86400000],['hours',3600000],['mins',60000],['secs',1000]]){const el=document.getElementById(id);if(el){el.textContent=Math.floor(d/n);d%=n;}}}
+tick();setInterval(tick,1000);
+</script>
+<script>
+/* ===== Background music ===== */
+(function(){
+  const audio=document.getElementById('bgMusic'),btn=document.getElementById('musicBtn');
+  audio.volume=.65;let userPaused=false;
+  const ui=()=>btn.classList.toggle('off',audio.paused);
+  audio.addEventListener('play',ui);audio.addEventListener('pause',ui);ui();
+  const start=()=>{if(!userPaused&&audio.paused)audio.play().catch(()=>{});};
+  start();
+  const evs=['pointerdown','touchstart','keydown','click'];
+  function unlock(e){
+    if(e.target&&e.target.closest&&e.target.closest('#musicBtn'))return;
+    start();
+    if(!audio.paused)evs.forEach(n=>document.removeEventListener(n,unlock));
+  }
+  evs.forEach(n=>document.addEventListener(n,unlock,{passive:true}));
+  btn.addEventListener('click',()=>{
+    if(audio.paused){userPaused=false;audio.play().catch(()=>{});}
+    else{userPaused=true;audio.pause();}
+  });
+})();
+
+/* ===== Cinematic fireworks (full screen) ===== */
+(function(){
+  const c=document.getElementById('fireworks'),ctx=c.getContext('2d');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W=0,H=0;
+  function size(){
+    const dpr=Math.min(window.devicePixelRatio||1,2);
+    W=window.innerWidth;H=window.innerHeight;
+    c.width=Math.round(W*dpr);c.height=Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  size();addEventListener('resize',size);
+
+  const COLS={gold:[255,196,70],pink:[255,95,165],violet:[175,120,255],white:[255,244,228],rose:[255,140,160],blue:[130,195,255],orange:[255,145,60]};
+  const KEYS=['gold','pink','violet','white','rose','blue','orange','gold','pink'];
+  const SPR={};
+  Object.keys(COLS).forEach(k=>{
+    const [r,g,b]=COLS[k],s=64,o=document.createElement('canvas');o.width=o.height=s;
+    const x=o.getContext('2d'),gr=x.createRadialGradient(s/2,s/2,0,s/2,s/2,s/2);
+    gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.16,'rgba('+r+','+g+','+b+',.95)');
+    gr.addColorStop(.5,'rgba('+r+','+g+','+b+',.22)');gr.addColorStop(1,'rgba('+r+','+g+','+b+',0)');
+    x.fillStyle=gr;x.fillRect(0,0,s,s);SPR[k]=o;
+  });
+  const rk=()=>KEYS[(Math.random()*KEYS.length)|0];
+
+  const rockets=[],parts=[],flashes=[],MAX=1500;
+  const K=()=>Math.max(.8,Math.min(1.6,W/720));
+
+  function launch(){
+    const f=Math.max(.8,H/900);
+    rockets.push({x:W*(.08+Math.random()*.84),y:H+8,vx:(Math.random()-.5)*1.1,
+      vy:-(9+Math.random()*3)*f,ty:H*(.08+Math.random()*.38),sc:.6+Math.random()*.55,
+      key:'gold',sx:0});
+  }
+  function burst(x,y,sc){
+    const k=K()*sc,t=Math.random();
+    const a=rk(),b=Math.random()<.5?rk():a;
+    const mob=W<520?.8:1;
+    let n,spd,drag,grav,decay,mode,willow=false;
+    if(t<.34){mode='peony';n=130;spd=4.6;drag=.976;grav=.034;decay=.0075;}
+    else if(t<.58){mode='willow';n=95;spd=3.9;drag=.968;grav=.022;decay=.0042;willow=true;}
+    else if(t<.78){mode='ring';n=80;spd=4.4;drag=.978;grav=.03;decay=.0085;}
+    else{mode='double';n=150;spd=4.8;drag=.976;grav=.034;decay=.0078;}
+    n=Math.round(n*mob*(reduce?.4:1));
+    const tilt=.35+Math.random()*.65,rot=Math.random()*6.28;
+    for(let i=0;i<n&&parts.length<MAX;i++){
+      const ang=Math.PI*2*i/n+Math.random()*.05;
+      let sp=spd*k,vx,vy,key=a;
+      if(mode==='ring'){
+        const ex=Math.cos(ang)*sp,ey=Math.sin(ang)*sp*tilt;
+        vx=ex*Math.cos(rot)-ey*Math.sin(rot);vy=ex*Math.sin(rot)+ey*Math.cos(rot);
+      }else{
+        let f=1-Math.random()*.16;
+        if(mode==='double'&&i%3===0){f*=.55;key=b;}
+        else if(mode==='willow'){key=Math.random()<.8?'gold':'orange';f=.55+Math.random()*.45;}
+        vx=Math.cos(ang)*sp*f;vy=Math.sin(ang)*sp*f;
+      }
+      parts.push({x,y,vx,vy,life:1,decay:decay*(.8+Math.random()*.5),drag,grav,
+        key,sz:(willow?1.1:1.5)*sc,glit:willow||Math.random()<.3,al:.55+sc*.45});
+    }
+    flashes.push({x,y,a:.42*sc+.1,rad:70*k,key:a});
+  }
+  function line(x1,y1,x2,y2,w,al,key){
+    const col=COLS[key];
+    ctx.strokeStyle='rgba('+col[0]+','+col[1]+','+col[2]+','+al.toFixed(3)+')';
+    ctx.lineWidth=w;ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();
+  }
+  let last=performance.now(),next=20,raf=0,finale=1500;
+  function frame(now){
+    raf=requestAnimationFrame(frame);
+    const dt=Math.min(2.5,(now-last)/16.67);last=now;
+    if(!W||!H)return;
+    ctx.globalCompositeOperation='destination-out';
+    ctx.fillStyle='rgba(0,0,0,'+Math.min(.5,.09*dt).toFixed(3)+')';
+    ctx.fillRect(0,0,W,H);
+    ctx.globalCompositeOperation='lighter';ctx.lineCap='round';
+
+    next-=dt;finale-=dt;
+    if(next<=0){launch();if(Math.random()<.35)setTimeout(launch,180);next=(reduce?120:38)+Math.random()*(reduce?140:55);}
+    if(finale<=0){for(let i=0;i<(reduce?3:8);i++)setTimeout(launch,i*170);finale=1500+Math.random()*900;}
+
+    for(let i=rockets.length-1;i>=0;i--){
+      const p=rockets[i],px=p.x,py=p.y;
+      p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy*=Math.pow(.992,dt);
+      line(px,py,p.x,p.y,2.2,.95,'gold');
+      ctx.globalAlpha=.9;ctx.drawImage(SPR.white,p.x-9,p.y-9,18,18);ctx.globalAlpha=1;
+      if(parts.length<MAX&&Math.random()<.85)
+        parts.push({x:p.x,y:p.y,vx:(Math.random()-.5)*.5,vy:.4+Math.random()*.7,life:.6,decay:.045,drag:.95,grav:.02,key:'orange',sz:.9,glit:false,al:.8});
+      if(p.y<=p.ty||p.vy>-2.2){burst(p.x,p.y,p.sc);rockets.splice(i,1);}
+    }
+    for(let i=flashes.length-1;i>=0;i--){
+      const f=flashes[i];f.a-=.03*dt;f.rad+=2.2*dt;
+      if(f.a<=0){flashes.splice(i,1);continue;}
+      const col=COLS[f.key],g=ctx.createRadialGradient(f.x,f.y,0,f.x,f.y,f.rad);
+      g.addColorStop(0,'rgba(255,245,225,'+f.a.toFixed(3)+')');
+      g.addColorStop(.4,'rgba('+col[0]+','+col[1]+','+col[2]+','+(f.a*.35).toFixed(3)+')');
+      g.addColorStop(1,'rgba('+col[0]+','+col[1]+','+col[2]+',0)');
+      ctx.fillStyle=g;ctx.beginPath();ctx.arc(f.x,f.y,f.rad,0,6.283);ctx.fill();
+    }
+    for(let i=parts.length-1;i>=0;i--){
+      const p=parts[i],px=p.x,py=p.y;
+      const d=Math.pow(p.drag,dt);
+      p.vx*=d;p.vy=p.vy*d+p.grav*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=p.decay*dt;
+      if(p.life<=0||p.y>H+20){parts.splice(i,1);continue;}
+      let al=Math.min(1,p.life*1.6)*p.al;
+      if(p.glit&&p.life<.55&&Math.random()<.5)al=Math.min(1,al+.55);
+      line(px,py,p.x,p.y,p.sz*1.3,al*.9,p.key);
+      const s=p.sz*(p.life>.8?9:7);
+      ctx.globalAlpha=al*.8;ctx.drawImage(SPR[p.key],p.x-s/2,p.y-s/2,s,s);ctx.globalAlpha=1;
+      if(p.glit&&p.life<.4&&Math.random()<.06){ctx.globalAlpha=1;ctx.drawImage(SPR.white,p.x-6,p.y-6,12,12);}
+    }
+    ctx.globalCompositeOperation='source-over';
+  }
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden)cancelAnimationFrame(raf);
+    else{last=performance.now();raf=requestAnimationFrame(frame);}
+  });
+  raf=requestAnimationFrame(frame);
+})();
+</script>
+<script>
+/* ===== Open gate: starts music, tries autoplay first ===== */
+(function(){
+  const gate=document.getElementById('gate'),audio=document.getElementById('bgMusic');
+  function openGate(){gate.classList.add('hide');document.body.classList.remove('locked');}
+  function go(){const p=audio.play();if(p&&p.catch)p.catch(()=>{});openGate();}
+  gate.addEventListener('click',go);
+  gate.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
+  // If the browser allows sound autoplay, skip the gate automatically.
+  const t=audio.play();
+  if(t&&t.then)t.then(openGate).catch(()=>{});
+})();
+</script>
+</body></html>
