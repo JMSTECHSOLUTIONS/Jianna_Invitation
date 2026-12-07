@@ -166,12 +166,12 @@ body.locked{overflow:hidden}
 
 <section id="rsvp"><div class="wrap"><div class="eyebrow">Kindly let us know</div><h2>Royal RSVP</h2>
 <p>Your presence is the greatest gift. Kindly confirm your attendance below.</p>
-<form name="royal-rsvp" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-<input type="hidden" name="form-name" value="royal-rsvp"><p hidden><label>Do not fill this out: <input name="bot-field"></label></p>
+<form id="royalRsvpForm">
+
 <div class="panel"><label for="guest">Guest / Parent Name</label><input id="guest" name="Guest or Parent Name" required placeholder="Enter your full name">
 <label for="children">Children’s Names (if any)</label><textarea id="children" name="Children Names" rows="3" placeholder="Enter each child's name"></textarea>
-<label for="status">Attendance</label><select id="status" name="Attendance" required><option value="">Please select</option><option>Coming</option><option>Undecided</option></select>
-<button class="btn" type="submit">Submit RSVP</button></div></form>
+<label for="status">Attendance</label><select id="status" name="Attendance" required><option value="">Please select</option><option value="Coming">Coming</option><option value="Pending">Pending</option><option value="Not Coming">Not Coming</option></select>
+<button class="btn" id="submitRsvp" type="submit">Submit RSVP</button><p id="rsvpMessage" role="status" aria-live="polite" style="margin:8px 0 0;font-size:14px"></p></div></form>
 <p style="font-size:13px">Thank you for responding. We look forward to celebrating with you!</p>
 </div></section>
 
@@ -346,4 +346,60 @@ tick();setInterval(tick,1000);
   if(t&&t.then)t.then(openGate).catch(()=>{});
 })();
 </script>
+
+<script>
+/* ===== Secure RSVP submission to Supabase ===== */
+(function(){
+  const form = document.getElementById('royalRsvpForm');
+  if (!form) return;
+  const message = document.getElementById('rsvpMessage');
+  const submit = document.getElementById('submitRsvp');
+  const SUPABASE_URL = 'https://jobjidtoswvrngjgkjwx.supabase.co';
+  const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_PHfOvPmle3h_YzSiL5q5Jg_VeuPBlzE';
+
+  form.addEventListener('submit', async function(event){
+    event.preventDefault();
+    message.textContent = '';
+    submit.disabled = true;
+    submit.textContent = 'Submitting...';
+
+    const guestName = document.getElementById('guest').value.trim();
+    const childrenNames = document.getElementById('children').value.trim();
+    const attendance = document.getElementById('status').value;
+
+    try {
+      const response = await fetch(SUPABASE_URL + '/rest/v1/jianna_rsvp_submissions', {
+        method: 'POST',
+        headers: {
+          'apikey': SUPABASE_PUBLISHABLE_KEY,
+          'Authorization': 'Bearer ' + SUPABASE_PUBLISHABLE_KEY,
+          'Content-Type': 'application/json',
+          'Prefer': 'return=minimal'
+        },
+        body: JSON.stringify({
+          guest_name: guestName,
+          children_names: childrenNames,
+          attendance_status: attendance
+        })
+      });
+      if (!response.ok) {
+        let detail = '';
+        try { detail = await response.text(); } catch (_) {}
+        throw new Error(detail || 'Unable to submit RSVP.');
+      }
+      form.reset();
+      message.style.color = '#39734b';
+      message.textContent = 'Your RSVP has been received. Thank you!';
+    } catch (error) {
+      console.error('RSVP submission failed:', error);
+      message.style.color = '#9b3555';
+      message.textContent = 'Sorry, your RSVP was not submitted. Please try again.';
+    } finally {
+      submit.disabled = false;
+      submit.textContent = 'Submit RSVP';
+    }
+  });
+})();
+</script>
+
 </body></html>
